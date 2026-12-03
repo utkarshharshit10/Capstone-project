@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Trails Travel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Utkarsh Travel</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#trips">Our Trips</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="banner">
+      <h2>Find your next adventure</h2>
+      <p>We help you plan fun and relaxing trips.</p>
+      <a class="button" href="#trips">See our trips</a>
+    </section>
+
+    <section id="trips">
+      <h2>Popular trips</h2>
+
+      <div class="trip-list">
+        <article class="trip">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Mountains and a river">
+          <h3>Mountain Adventure</h3>
+          <p>Enjoy beautiful views and peaceful walks in the mountains.</p>
+          <p><strong>From $900</strong></p>
+        </article>
+
+        <article class="trip">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Colorful Italian seaside town">
+          <h3>Italian Coast</h3>
+          <p>Visit seaside towns and try delicious local food.</p>
+          <p><strong>From $1,200</strong></p>
+        </article>
+
+        <article class="trip">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Cabin beside a lake">
+          <h3>Lake Getaway</h3>
+          <p>Relax by the water and enjoy the fresh air.</p>
+          <p><strong>From $750</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="itinerary">
+      <h2>Example trip plan</h2>
+      <ol>
+        <li>Arrive and meet your travel guide.</li>
+        <li>Explore the local area.</li>
+        <li>Enjoy a day outdoors.</li>
+        <li>Relax and take photos.</li>
+      </ol>
+    </section>
+
+    <section id="reviews">
+      <h2>What our travelers say</h2>
+      <blockquote>
+        “It was easy to plan, and I had a wonderful time!”
+        <footer>— Sam, recent traveler</footer>
+      </blockquote>
+    </section>
+
+    <section id="contact">
+      <h2>Ask us about a trip</h2>
+
+      <form action="#" method="post">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="destination">Where would you like to go?</label>
+        <select id="destination" name="destination">
+          <option value="">Choose a trip</option>
+          <option value="mountains">Mountain Adventure</option>
+          <option value="italy">Italian Coast</option>
+          <option value="lake">Lake Getaway</option>
+        </select>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Sunny Trails Travel</p>
+  </footer>
+
+</body>
+</html>
